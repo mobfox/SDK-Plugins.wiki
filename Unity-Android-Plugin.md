@@ -7,6 +7,11 @@ AndroidManifest.xml file
 libs directory (and content)
 res directory (and content)
 ```
+1. your Unity project, create a folder ```Assets/Scripts```
+Copy the following file from Scripts directory into that directory:
+```
+MobFox.cs
+```
 ## Native Ad
 the layout below is used to show native assets:
 
