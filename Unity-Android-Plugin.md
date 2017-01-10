@@ -8,6 +8,7 @@ Copy the following from ```Plugins/Android``` into that directory:<br />
 1. In your Unity project, create a folder ```Assets/Scripts```.<br />
 Copy the following file from Scripts directory into that directory:<br />
 ```MobFox.cs```
+1. In your Unity project, create a folder ```Assets/Scripts```.
 ## Native Ad
 the layout below is used to show native assets:
 
