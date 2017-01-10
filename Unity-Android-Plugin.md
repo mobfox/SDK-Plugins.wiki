@@ -21,7 +21,6 @@ MobFox.cs
 1. Find callback functions in MobFox script to handle events:<br />
 ```
 * banner:
-
    * bannerReady
    * bannerError
    * bannerClosed
@@ -29,15 +28,13 @@ MobFox.cs
    * bannerFinished
 
 * interstitial:
-
    * interstitialReady
    * interstitialError
    * interstitialClosed
    * interstitialClicked
    * interstitialFinished
 ```
-
-    You can also change the location and dimensions of banner ads by altering the parameters passed
-    in ShowMobFoxBanner_iPhone or ShowMobFoxBanner_Android (0, 0, 320, 50) are the default.
-
-    By default, use of location info is disabled. To enable it, you can call MobFox.SetUseLocation(true).
+1. Its possible to change the location and dimensions of banner ads by altering the parameters passed in ```ShowMobFoxBanner_Android```. <br /> 
+```(0, 0, 320, 50)``` are the default.
+1. By default, use of location info is disabled. To enable it, you can call ```MobFox.SetUseLocation(true)```.
+    
