@@ -1,5 +1,6 @@
 ## Installation
-1.Download ```MobFoxUnityPluginDistributables.zip``` and Extract it’s content into a temporary directory.
+1. Download ```MobFoxUnityPluginDistributables.zip``` and Extract it’s content into a temporary directory.
+1. Install the [MoPub Android SDK](https://github.com/mopub/mopub-android-sdk).
 ## Native Ad
 the layout below is used to show native assets:
 
