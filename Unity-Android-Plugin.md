@@ -7,9 +7,7 @@ Copy the following from ```Plugins/Android``` into that directory:<br />
 ```res directory (and content)```
 1. In your Unity project, create a folder ```Assets/Scripts```.<br />
 Copy the following file from Scripts directory into that directory:
-```
-MobFox.cs
-```
+```MobFox.cs```
 1. In your Unity project, create a game object called ```MobFoxObject```.<br /> Attach the MobFox script to it.
 1. Fill the ```Mob Fox Banner Inventory Hash``` field with your banner inventory hash.
 1. Fill the ```Mob Fox Interstitial Inventory Hash``` field with your Interstitial inventory hash.
