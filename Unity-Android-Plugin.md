@@ -16,8 +16,7 @@ Copy the following file from Scripts directory into that directory:<br />```MobF
 1. Use ```MobFox.CreateAndShowMobFoxInterstitial``` to display a interstitial ad.
 1. To only load the interstitial use ```MobFox.CreateMobFoxInterstitial```.<br />show the interstitial in the ```interstitialReady``` event with the ```MobFox.ShowMobFoxInterstitial``` method.
 1. Find callback functions in MobFox script to handle events:<br />
-```
-* banner:
+```* banner:
    * bannerReady
    * bannerError
    * bannerClosed
@@ -29,8 +28,7 @@ Copy the following file from Scripts directory into that directory:<br />```MobF
    * interstitialError
    * interstitialClosed
    * interstitialClicked
-   * interstitialFinished
-```
+   * interstitialFinished```
 1. Its possible to change the location and dimensions of banner ads by altering the parameters passed in ```ShowMobFoxBanner_Android```. <br /> 
 ```(0, 0, 320, 50)``` are the default.
 1. By default, use of location info is disabled. To enable it, you can call ```MobFox.SetUseLocation(true)```.
