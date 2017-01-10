@@ -1,5 +1,43 @@
-MobFox Unity plugin
+## Installation
+1.Download ```MobFoxUnityPluginDistributables.zip``` and Extract it’s content into a temporary directory.
+## Native Ad
+the layout below is used to show native assets:
 
+```xml
+
+// ...
+
+<RelativeLayout
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:id="@+id/nativeLayout"
+    android:layout_below="@+id/spinnerInvh">
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:id="@+id/headline"/>
+        <ImageView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:adjustViewBounds="true"
+            android:maxWidth="300dp"
+            android:maxHeight="300dp"
+            android:scaleType="fitCenter"
+            android:id="@+id/nativeIcon"
+            android:layout_below="@+id/headline"/>
+        <ImageView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:adjustViewBounds="true"
+            android:maxHeight="300dp"
+            android:scaleType="fitCenter"
+            android:id="@+id/nativeMainImg"
+            android:layout_below="@+id/nativeIcon"/>
+</RelativeLayout>
+ 
+// ...
+ 
+```
 1. The  MobFoxUnityPluginDistributables.zip contains all the files you will need.
     Extract it’s content into a temporary directory.
 
