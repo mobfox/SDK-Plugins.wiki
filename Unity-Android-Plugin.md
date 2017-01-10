@@ -1,6 +1,6 @@
 ## Installation
 1. Download ```MobFoxUnityPluginDistributables.zip``` and Extract it’s content into a temporary directory.
-1. In your Unity project, create folder ```Assets/Plugin/Android```.
+1. In your Unity project, create folder ```Assets/Plugin/Android```.<br />
 Copy the following from ```Plugins/Android``` into that directory:<br />
 ```AndroidManifest.xml file```<br />
 ```libs directory (and content)```<br />
