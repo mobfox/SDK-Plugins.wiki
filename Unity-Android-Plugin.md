@@ -6,8 +6,7 @@ Copy the following from ```Plugins/Android``` into that directory:<br />
 ```libs directory (and content)```<br />
 ```res directory (and content)```
 1. In your Unity project, create a folder ```Assets/Scripts```.<br />
-Copy the following file from Scripts directory into that directory:<br />```MobFox.cs```<br />
-![MoPub Set up Custom Native Network](https://github.com/mobfox/SDK-Plugins/blob/master/Unity/Docs/dir_structure.png)
+Copy the following file from Scripts directory into that directory:<br />```MobFox.cs```<br /><br />(https://github.com/mobfox/SDK-Plugins/blob/master/Unity/Docs/dir_structure.png)
 1. In your Unity project, create a game object called ```MobFoxObject```.<br /> Attach the MobFox script to it.
 1. Fill the ```Mob Fox Banner Inventory Hash``` field with your banner inventory hash.
 1. Fill the ```Mob Fox Interstitial Inventory Hash``` field with your Interstitial inventory hash.
