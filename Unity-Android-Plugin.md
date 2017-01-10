@@ -12,11 +12,10 @@ MobFox.cs
 ```
 1. In your Unity project, create a game object called ```MobFoxObject```.<br /> Attach the MobFox script to it.
 1. Fill the ```Mob Fox Banner Inventory Hash``` field with your banner inventory hash.
-1. In your Unity project, create a game object called ```MobFoxObject```.<br /> Attach the MobFox script to it.
+1. Fill the ```Mob Fox Interstitial Inventory Hash``` field with your Interstitial inventory hash.
+1. Fill the ```Mob Fox Game Object Name``` field with the name of the game object if you use one other than ```MobFoxObject```.
 
-6. Fill the ‘Mob Fox Banner Inventory Hash’ field with your MobFox hash id for banners.
 
-7. Fill the ‘Mob Fox Interstitial Inventory Hash’ field with your MobFox hash id for interstitials.
 
 8. Fill the ‘Mob Fox Game Object Name’ field with the name of the game object if you use one other
     than ‘MobFoxObject’.
