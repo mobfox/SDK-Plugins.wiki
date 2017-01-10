@@ -18,7 +18,16 @@ MobFox.cs
 1. Use ```MobFox.ShowMobFoxSmartBanner``` to display a smart banner (full width, height 50 / 90).
 1. Use ```MobFox.CreateAndShowMobFoxInterstitial``` to display a interstitial ad.
 1. To only load the interstitial use ```MobFox.CreateMobFoxInterstitial```.<br />show the interstitial in the ```interstitialReady``` event with the ```MobFox.ShowMobFoxInterstitial``` method.
-1. Find callback functions in MobFox script to handle events:
+1. Find callback functions in MobFox script to handle events:<br />
+```
+* location:
+   * key: "location"
+   * format: Location (java class)
+* gender:
+   * key: "gender"
+   * format: String
+   * value: "m|f"
+```
 
     Inside the MobFox script you can find the callback functions you can use to handle events related to the
     banner ads (bannerReady, bannerError, bannerClosed, bannerClicked, bannerFinished) or interstitial
