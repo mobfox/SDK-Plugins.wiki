@@ -26,6 +26,7 @@ MobFox.cs
    * bannerClosed
    * bannerClicked
    * bannerFinished
+
 * interstitial:
    * interstitialReady
    * interstitialError
@@ -33,10 +34,6 @@ MobFox.cs
    * interstitialClicked
    * interstitialFinished
 ```
-
-    Inside the MobFox script you can find the callback functions you can use to handle events related to the
-    banner ads (bannerReady, bannerError, bannerClosed, bannerClicked, bannerFinished) or interstitial
-    ads (interstitialReady, interstitialError, interstitialClosed, interstitialClicked, interstitialFinished).
 
     You can also change the location and dimensions of banner ads by altering the parameters passed
     in ShowMobFoxBanner_iPhone or ShowMobFoxBanner_Android (0, 0, 320, 50) are the default.
