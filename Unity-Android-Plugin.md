@@ -6,7 +6,8 @@ Copy the following from ```Plugins/Android``` into that directory:
 AndroidManifest.xml file
 libs directory (and content)
 res directory (and content)
-```1. your Unity project, create a folder ```Assets/Scripts```
+```
+1. In your Unity project, create a folder ```Assets/Scripts```
 Copy the following file from Scripts directory into that directory:
 ```
 MobFox.cs
