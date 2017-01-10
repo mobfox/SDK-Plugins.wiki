@@ -21,6 +21,7 @@ MobFox.cs
 1. Find callback functions in MobFox script to handle events:<br />
 ```
 * banner:
+
    * bannerReady
    * bannerError
    * bannerClosed
@@ -28,6 +29,7 @@ MobFox.cs
    * bannerFinished
 
 * interstitial:
+
    * interstitialReady
    * interstitialError
    * interstitialClosed
