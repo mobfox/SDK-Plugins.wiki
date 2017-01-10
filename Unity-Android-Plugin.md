@@ -11,7 +11,8 @@ Copy the following file from Scripts directory into that directory:
 MobFox.cs
 ```
 1. In your Unity project, create a game object called ```MobFoxObject```.<br /> Attach the MobFox script to it.
-
+1. Fill the ```Mob Fox Banner Inventory Hash``` field with your banner inventory hash.
+1. In your Unity project, create a game object called ```MobFoxObject```.<br /> Attach the MobFox script to it.
 
 6. Fill the ‘Mob Fox Banner Inventory Hash’ field with your MobFox hash id for banners.
 
