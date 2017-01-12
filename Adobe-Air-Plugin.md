@@ -2,7 +2,7 @@ For both Android and iOS:
 
 1. The  MobFoxPlugin.ane is the native extension you need to incorporate in your application. Download it, and save it on your computer. You can also use the “MobFoxDemo” demo application as an example app to start from.
 	
-1. In your “<Project-name>-app.xml” file, make sure the following lines are added:
+2. In your “<Project-name>-app.xml” file, make sure the following lines are added:
 ```xml
 <android>
     <colorDepth>16bit</colorDepth>
@@ -53,9 +53,11 @@ For both Android and iOS:
 </extensions>
 ```
 
-	1.	In the view you want to put your ads in, add the following script into the mxml file:
+	
+3. In the view you want to put your ads in, add the following script into the mxml file:
 
-	<fx:Script>
+```xml
+<fx:Script>
 	<![CDATA[
 		import com.mobfox.air.plugin.MobFoxPluginController;
 		import com.mobfox.air.plugin.events.MobFoxPluginEvent;
@@ -250,37 +252,13 @@ For both Android and iOS:
 			
 	    ]]>
 	</fx:Script>
-
-
-
-
-	1.	
-	2.	Right-click your project entry in the left pane in Adobe Flash Builder 4.7, and select “properties”.
-	3.	
-	1.	Select “Flex Build Path”, and go to the “Native Extensions” tab. If you already see “MobFoxPlugin.ane” in the list – select it and “Remove” it.  Now click “Add ANE...” and browse to the location where you saved the “MobFoxPlugin.ane” file. Ignore the “X” near the added file – it is there because the extension does not support desktop apps – only mobile. Click “OK” and get out.
-	2.	 
-	3.	Right-click the project in the left pane again, and select “properties” again, but this time expand the “Flex Build Packaging” line, and repeat the following for both “Apple iOS” and “Google Android” lines.
-	4.	 
-	5.	Click “Apple iOS”, and go to the “Native Extensions” tab. Click on the checkbox in the “Package” column to get to the following state (you may have to click it several times):
-	6.	
-	7.	 
-	8.	 
-	9.	 
-	10.	 
-	11.	 
-	12.	  
-	13.	
-	14.	
-	15.	
-	16.	
-	17.	
-	18.	
-	19.	
-	20.	
-	21.	
-	22.	Click “Apply”, then “OK”.
-	23.	 
-	24.	Repeat steps 5,6 for “Google Android”.
-	25.	 
-	26.	Clean and build the project – you should be ready to go.
+```
+	
+4. Right-click your project entry in the left pane in Adobe Flash Builder 4.7, and select “properties”.	
+5. Select “Flex Build Path”, and go to the “Native Extensions” tab. If you already see “MobFoxPlugin.ane” in the list – select it and “Remove” it.  Now click “Add ANE...” and browse to the location where you saved the “MobFoxPlugin.ane” file. Ignore the “X” near the added file – it is there because the extension does not support desktop apps – only mobile. Click “OK” and get out.
+6. Right-click the project in the left pane again, and select “properties” again, but this time expand the “Flex Build Packaging” line, and repeat the following for both “Apple iOS” and “Google Android” lines.	 
+7. Click “Apple iOS”, and go to the “Native Extensions” tab. Click on the checkbox in the “Package” column to get to the following state (you may have to click it several times).
+8. Click “Apply”, then “OK”.
+9. Repeat steps 5,6 for “Google Android”.
+10. Clean and build the project – you should be ready to go.
 
