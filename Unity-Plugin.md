@@ -32,8 +32,6 @@ Copy the following file from Scripts directory into that directory:<br />```MobF
    * interstitialClosed
    * interstitialClicked
    * interstitialFinished
-1. Its possible to change the location and dimensions of banner ads by altering the parameters passed in ```ShowMobFoxBanner_Android```. <br /> 
-```(0, 0, 320, 50)``` are the default.
 1. By default, use of location info is disabled. To enable it, you can call ```MobFox.SetUseLocation(true)```.
     
 # iOS
