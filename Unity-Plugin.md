@@ -16,7 +16,7 @@ Copy the following file from Scripts directory into that directory:<br />```MobF
 1. Fill the ```Top, Left``` fields with your location preferences.
 1. Fill the ```Width, Height``` fields with your banner size (default 320x50).<br /><br />![Unity MobFox Game Object](https://github.com/mobfox/SDK-Plugins/blob/master/Unity/Docs/img/MobFoxObject.png)
 1. Use ```MobFox.ShowMobFoxBanner``` to display a banner ad.
-1. Use ```MobFox.ShowMobFoxSmartBanner``` to display a smart banner (full width, height 50 / 90).
+1. Use ```MobFox.HideMobFoxBanner```, ```MobFox.UnhideMobFoxBanner``` to hide / unhide a banner ad.
 1. Use ```MobFox.CreateAndShowMobFoxInterstitial``` to display a interstitial ad.
 1. To only load the interstitial use ```MobFox.CreateMobFoxInterstitial```.<br />show the interstitial in the ```interstitialReady``` event with the ```MobFox.ShowMobFoxInterstitial``` method.
 1. Find callback functions in MobFox script to handle events:<br />
