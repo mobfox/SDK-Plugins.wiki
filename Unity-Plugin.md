@@ -33,6 +33,8 @@ Copy the following file from Scripts directory into that directory:<br />```MobF
    * interstitialClicked
    * interstitialFinished
 1. By default, use of location info is disabled. To enable it, you can call ```MobFox.SetUseLocation(true)```.
+## Demo app
+1. [Unity with MobFox](https://github.com/mobfox/SDK-Plugins/tree/master/Unity/MobFox-Unity-Demo) demo app is available. With Banner, Interstitial and native test ads integrated, its highly recommended to use this as reference.
     
 # iOS
 This feature lets you develop with unity and use MobFox's SDK.
