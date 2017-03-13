@@ -1,7 +1,7 @@
 # Android
 
 ## Installation
-1. Download or clone whole ```SDK-Plugins``` project and Extract it’s content into a temporary directory.
+1. Download or clone whole ```SDK-Plugins``` project and Extract ```SDK-Plugins/Unity``` content into a temporary directory.
 1. In your Unity project, create folder ```Assets/Plugin/Android```.<br />
 Copy the following from ```Plugins/Android``` into that directory:<br />
 ```AndroidManifest.xml file```<br />
