@@ -52,15 +52,13 @@ Instructions:
  * ```MobFoxUnityPlugin.mm```
  
 2. In your **Unity** project, create a folder ```Assets/Scripts```.
-Copy the following file from **Scripts** directory into that directory:
-
- **MobFox.cs**
- ![Unity Project Tree](https://github.com/mobfox/SDK-Plugins/blob/master/Unity/Docs/dir_structure.png)
+Copy the following file from **Scripts** directory into that directory:<br />```MobFox.cs```<br /><br />![Unity Project Tree](https://github.com/mobfox/SDK-Plugins/blob/master/Unity/Docs/dir_structure.png)
+<br />
 
 3. In your **Unity** project, create a game object called ```MobFoxObject```. Attach the **MobFox** script to it.
-
+<br />
  ![Unity MobFox Game Object](https://github.com/mobfox/SDK-Plugins/blob/master/Unity/Docs/img/MobFoxObject.png)
- 
+ <br />
 4. Fill the **‘Mob Fox Banner Inventory Hash’** field with your MobFox hash id for banners.
 
 5. Fill the **‘Mob Fox Interstitial Inventory Hash’** field with your MobFox hash id for interstitials.
