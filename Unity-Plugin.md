@@ -55,19 +55,29 @@ Instructions:
 Copy the following file from **Scripts** directory into that directory:<br />```MobFox.cs```<br /><br />![Unity Project Tree](https://github.com/mobfox/SDK-Plugins/blob/master/Unity/Docs/dir_structure.png)
 <br />
 
-3. In your **Unity** project, create a game object called ```MobFoxObject```. Attach the **MobFox** script to it.
-<br />
- ![Unity MobFox Game Object](https://github.com/mobfox/SDK-Plugins/blob/master/Unity/Docs/img/MobFoxObject.png)
- <br />
-4. Fill the **‘Mob Fox Banner Inventory Hash’** field with your MobFox hash id for banners.
-
-5. Fill the **‘Mob Fox Interstitial Inventory Hash’** field with your MobFox hash id for interstitials.
-
-6. Fill the **‘Mob Fox Game Object Name’** field with the name of the game object if you use one other than ‘MobFoxObject’.
-
-7. Now you can use ```MobFox.ShowMobFoxBanner``` to display a banner ad, and/or ```MobFox.ShowMobFoxInterstitial``` to display an interstitial ad.
-
-Inside the MobFox script you can find the callback functions you can use to handle events related to the banner ads (bannerReady, bannerError, bannerClosed, bannerClicked, bannerFinished) or interstitial ads (interstitialReady, interstitialError, interstitialClosed, interstitialClicked, interstitialFinished).
-
-You can also change the location and dimensions of banner ads by altering the parameters passed in ```ShowMobFoxBanner_iPhone``` 
-(0, 0, 320, 50) are the default.
+1. In your Unity project, create a game object called ```MobFoxObject```.<br /> Attach the MobFox script to it.
+1. Fill the ```Mob Fox Banner Inventory Hash``` field with your banner inventory hash.
+1. Fill the ```Mob Fox Interstitial Inventory Hash``` field with your Interstitial inventory hash.
+1. Fill the ```Mob Fox Game Object Name``` field with the name of the game object if you use one other than ```MobFoxObject```.
+1. Fill the ```Top, Left``` fields with your location preferences.
+1. Fill the ```Width, Height``` fields with your banner size (default 320x50).<br /><br />![Unity MobFox Game Object](https://github.com/mobfox/SDK-Plugins/blob/master/Unity/Docs/img/MobFoxObject.png)
+1. Use ```MobFox.ShowMobFoxBanner``` to display a banner ad.
+1. Use ```MobFox.HideMobFoxBanner```, ```MobFox.UnhideMobFoxBanner``` to hide / unhide a banner ad.
+1. Use ```MobFox.CreateAndShowMobFoxInterstitial``` to display a interstitial ad.
+1. To only load the interstitial use ```MobFox.CreateMobFoxInterstitial```.<br />show the interstitial in the ```interstitialReady``` event with the ```MobFox.ShowMobFoxInterstitial``` method.
+1. Find callback functions in MobFox script to handle events:<br />
+* banner:
+   * bannerReady
+   * bannerError
+   * bannerClosed
+   * bannerClicked
+   * bannerFinished
+* interstitial:
+   * interstitialReady
+   * interstitialError
+   * interstitialClosed
+   * interstitialClicked
+   * interstitialFinished
+1. By default, use of location info is disabled. To enable it, you can call ```MobFox.SetUseLocation(true)```.
+## Demo app
+1. [Unity with MobFox](https://github.com/mobfox/SDK-Plugins/tree/master/Unity/MobFox-Unity-Demo) demo app is available. With Banner, Interstitial and native test ads integrated, its highly recommended to use this as reference.
