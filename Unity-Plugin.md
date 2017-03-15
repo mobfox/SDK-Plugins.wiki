@@ -55,9 +55,8 @@ Instructions:
 Copy the following file from **Scripts** directory into that directory:
 
  **MobFox.cs**
- 
- ![Image of MobFox.cs](https://github.com/mobfox/MobFox-Android-SDK-Core-Lib/blob/master/resources/MobFox.cs.png)
-![Unity MobFox Game Object](https://github.com/mobfox/SDK-Plugins/blob/master/Unity/Docs/img/MobFoxObject.png)
+ ![Unity Project Tree](https://github.com/mobfox/SDK-Plugins/blob/master/Unity/Docs/dir_structure.png)
+
 3. In your **Unity** project, create a game object called ```MobFoxObject```. Attach the **MobFox** script to it.
 
  ![Unity MobFox Game Object](https://github.com/mobfox/SDK-Plugins/blob/master/Unity/Docs/img/MobFoxObject.png)
