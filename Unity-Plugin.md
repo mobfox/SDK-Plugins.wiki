@@ -57,11 +57,10 @@ Copy the following file from **Scripts** directory into that directory:
  **MobFox.cs**
  
  ![Image of MobFox.cs](https://github.com/mobfox/MobFox-Android-SDK-Core-Lib/blob/master/resources/MobFox.cs.png)
-
+![Unity MobFox Game Object](https://github.com/mobfox/SDK-Plugins/blob/master/Unity/Docs/img/MobFoxObject.png)
 3. In your **Unity** project, create a game object called ```MobFoxObject```. Attach the **MobFox** script to it.
 
- ![Image of Unityproject](https://github.com/mobfox/MobFox-Android-SDK-Core-Lib/blob/master/resources/Unity%20project.png)
- 
+ ![Unity MobFox Game Object](https://github.com/mobfox/SDK-Plugins/blob/master/Unity/Docs/img/MobFoxObject.png)
  
 4. Fill the **‘Mob Fox Banner Inventory Hash’** field with your MobFox hash id for banners.
 
