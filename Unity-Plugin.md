@@ -65,7 +65,8 @@ Copy the following file from **Scripts** directory into that directory:<br />```
 10. Use ```MobFox.HideMobFoxBanner```, ```MobFox.UnhideMobFoxBanner``` to hide / unhide a banner ad.
 11. Use ```MobFox.CreateAndShowMobFoxInterstitial``` to display a interstitial ad.
 12. To only load the interstitial use ```MobFox.CreateMobFoxInterstitial```.<br />show the interstitial in the ```interstitialReady``` event with the ```MobFox.ShowMobFoxInterstitial``` method.
-13. Find callback functions in MobFox script to handle events:<br />
+13. To load a native ad use ```MobFox.ShowMobFoxNative```
+14. Find callback functions in MobFox script to handle events:<br />
 * banner:
    * bannerReady
    * bannerError
@@ -78,6 +79,9 @@ Copy the following file from **Scripts** directory into that directory:<br />```
    * interstitialClosed
    * interstitialClicked
    * interstitialFinished
+* native:
+   * nativeReady (see demo code for how to get the native components from the passed param)
+   * nativeError
 14. By default, use of location info is disabled. To enable it, you can call ```MobFox.SetUseLocation(true)```.
 ## Demo app
 15. [Unity with MobFox](https://github.com/mobfox/SDK-Plugins/tree/master/Unity/MobFox-Unity-Demo) demo app is available. With Banner, Interstitial and native test ads integrated, its highly recommended to use this as reference.
