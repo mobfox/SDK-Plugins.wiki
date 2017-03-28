@@ -248,7 +248,7 @@
             draw_text(120,bbox_top,global.nativeTitle);
         }
 
-        if (string_length(global.nativeBody)&gt;0)
+        if (string_length(global.nativeBody)>0)
         {
             draw_set_valign(fa_top);
             draw_set_halign(fa_left);
@@ -260,7 +260,7 @@
    And when the user taps on the native ad area:
 
    ```
-        if (string_length(global.nativeClickUrl)&gt;0)
+        if (string_length(global.nativeClickUrl)>0)
         {
             url_open(global.nativeClickUrl);
         }
