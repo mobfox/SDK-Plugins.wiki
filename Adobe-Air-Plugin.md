@@ -3,6 +3,12 @@
 1. The  MobFoxPlugin.ane is the native extension you need to incorporate in your application. Download it, and save it on your computer. You can also use the “MobFoxDemo” demo application as an example app to start from.
 	
 1. In your “\<Project-name\>-app.xml” file, make sure the following lines are added:
+
+   ```
+
+   Bla bla bla
+
+   ```
    
 1. In the view you want to put your ads in, add the following script into the mxml file:
 
