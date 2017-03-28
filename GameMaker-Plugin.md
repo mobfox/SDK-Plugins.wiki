@@ -49,5 +49,8 @@
 
    ```
 
+1. To hide or unhide a banner - call ```hide_banner() / unhide_banner()```
+
+
 
 
