@@ -7,9 +7,7 @@
    ```
 
    <android>
-
-   Bla bla bla
-
+        <colorDepth>16bit</colorDepth>
    </android>
 
 
