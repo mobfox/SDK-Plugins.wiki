@@ -49,8 +49,63 @@
 
    ```
 
-1. To hide or unhide a banner - call ```hide_banner() / unhide_banner()```
+1. To hide or unhide a banner - call ```hide_banner()``` or ```unhide_banner()```
 
 
+
+
+## Interstitial ads
+
+1. To show an interstitial ad - call ```create_interstitial("<hash code>")```
+
+1. To receive callbacks - create a **SOCIAL** event:
+
+   The event receives 2 parameters - '**type**' and '**data**' (if needed)
+
+   ```
+    var type = ds_map_find_value(async_load,"type");
+
+    if (type == "interstitialError") {
+        // an error occurred - read the 'data' param to get the cause
+        var data = ds_map_find_value(async_load,"data");
+        show_toast("interstitialError: "+data);
+    }
+
+    if (type == "interstitialReady") {
+        // interstitial loaded successfully
+        show_toast("interstitialReady");
+
+        // called to display the loaded interstitial
+        show_interstitial();
+    }
+
+    if (type == "interstitialClosed") {
+        show_toast("interstitialClosed");
+    }
+
+    if (type == "interstitialClicked") {
+        // interstitial clicked
+        show_toast("interstitialClicked");
+    }
+
+    if (type == "interstitialFinished") {
+        // interstitial finished
+        show_toast("interstitialFinished");
+    }
+
+    if (type == "interstitialShown") {
+        show_toast("interstitialShown");
+    }
+
+   ```
+
+
+
+
+
+
+## Location
+
+1. To enable/disable use of location info for ads - call ```set_use_location(1/0)```
 
 
