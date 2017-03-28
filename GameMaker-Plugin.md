@@ -16,7 +16,38 @@
 
 1. To show a banner ad - call ```create_banner("<hash code>",x,y,width,height)```
 
-1. To receive callbacks - create a **SOCIAL** event.
+1. To receive callbacks - create a **SOCIAL** event:
+
+   The event receives 2 parameters - '**type**' and '**data**' (if needed)
+
+   ```
+    var type = ds_map_find_value(async_load,"type");
+
+    if (type == "bannerError") {
+        // an error occurred - read the 'data' param to get the cause
+        var data = ds_map_find_value(async_load,"data");
+        show_toast("bannerError: "+data);
+    }
+
+    if (type == "bannerReady") {
+        // banner loaded successfully
+        show_toast("bannerReady");
+    }
+
+    if (type == "bannerClosed") {
+        show_toast("bannerClosed");
+    }
+
+    if (type == "bannerClicked") {
+        // banner clicked
+        show_toast("bannerClicked");
+    }
+    if (type == "bannerFinished") {
+        // banner finished
+        show_toast("bannerFinished");
+    }
+
+   ```
 
 
 
