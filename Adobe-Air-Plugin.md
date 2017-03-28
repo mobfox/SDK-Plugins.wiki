@@ -57,12 +57,10 @@
 		]]></InfoAdditions>
         <requestedDisplayResolution>high</requestedDisplayResolution>
     </iPhone>
-    
 
-
-        <extensions>
-            <extensionID>com.mobfox.air.plugin</extensionID>
-        </extensions>
+    <extensions>
+        <extensionID>com.mobfox.air.plugin</extensionID>
+    </extensions>
 
    ```
    
