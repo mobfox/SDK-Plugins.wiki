@@ -29,7 +29,8 @@
 			
     ]]></manifestAdditions>
 </android>
-
+```
+```
 <iPhone>
     <InfoAdditions><![CDATA[
 		<key>UIDeviceFamily</key>
