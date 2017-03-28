@@ -37,11 +37,11 @@
 
 ```html
     <div class="native" id="native-component">
-	    <br>
-	    <br>
+        <br>
+        <br>
         <label id="nativeTitle" for="title">(Native ad title)</label>
-	    <br>
-	    <br>
+        <br>
+        <br>
         <label id="nativeBody" for="body">(Native ad body)</label>
         <br>
         <br>
@@ -146,11 +146,11 @@ MobFoxPlugin.createNative(<hash-id>);
 
 ```html
     <div class="native" id="native-component">
-	    <br>
-	    <br>
+        <br>
+        <br>
         <label id="nativeTitle" for="title">(Native ad title)</label>
-	    <br>
-	    <br>
+        <br>
+        <br>
         <label id="nativeBody" for="body">(Native ad body)</label>
         <br>
         <br>
