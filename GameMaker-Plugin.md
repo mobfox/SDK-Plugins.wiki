@@ -2,7 +2,7 @@
 
 ## Installation
 
-1. The  ##MobFoxForGameMaker.gmez## is the native extension you need to incorporate in your application. 
+1. The  **MobFoxForGameMaker.gmez** is the native extension you need to incorporate in your application. 
    Download it, and save it on your computer. You can also use the “MobFoxDemo” demo project as
    an example app to start from.
 	
