@@ -8,6 +8,35 @@
 
    <android>
         <colorDepth>16bit</colorDepth>
+        <manifestAdditions><![CDATA[
+	    <manifest android:installLocation="auto">
+    		<uses-permission android:name="android.permission.INTERNET" />
+    		<uses-permission android:name="android.permission.READ_PHONE_STATE" />
+    		<uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+    		<uses-permission android:name="android.permission.ACCESS_WIFI_STATE" />
+    		<uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION" />
+    		<uses-permission android:name="android.permission.ACCESS_FINE_LOCATION" />
+    		<uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE" />
+			    
+	        <application android:enabled="true">
+		    <meta-data
+            		android:name="com.google.android.gms.version"
+            		android:value="@integer/google_play_services_version" />
+            			
+		    <activity 
+		    	android:name="com.mobfox.sdk.interstitialads.InterstitialActivity"
+		    	>
+		    </activity>
+            			
+		    <activity 
+		    	android:name="com.mobfox.air.plugin.MyActivity"
+		    	>
+		    </activity>
+            			
+             	</application>
+	    </manifest>
+			
+	]]></manifestAdditions>
    </android>
 
 
