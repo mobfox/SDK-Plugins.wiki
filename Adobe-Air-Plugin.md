@@ -6,7 +6,7 @@
 
    ```
 
-   <android>
+    <android>
         <colorDepth>16bit</colorDepth>
         <manifestAdditions><![CDATA[
 	    <manifest android:installLocation="auto">
@@ -37,8 +37,32 @@
 	    </manifest>
 			
 	]]></manifestAdditions>
-   </android>
+    </android>
 
+    <iPhone>
+        <InfoAdditions><![CDATA[
+			<key>UIDeviceFamily</key>
+			<array>
+				<string>1</string>
+				<string>2</string>
+			</array>
+			<key>NSAppTransportSecurity</key>
+			<dict>
+    			<key>NSAllowsArbitraryLoads</key>
+    			<true/>
+			</dict>        	
+        	<key>UIRequiresPersistentWiFi</key> 
+        		<string>NO
+        	</string> 
+		]]></InfoAdditions>
+        <requestedDisplayResolution>high</requestedDisplayResolution>
+    </iPhone>
+    
+
+
+        <extensions>
+            <extensionID>com.mobfox.air.plugin</extensionID>
+        </extensions>
 
    ```
    
