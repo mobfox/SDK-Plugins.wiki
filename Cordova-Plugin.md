@@ -17,40 +17,40 @@
 – There are 5 buttons and a checkbox:
 
 ```html
-    		<div class="card">
-        		<button class="btn btn-block btn-primary" id="show-banner">Show Banner</button>
-        		<br>
-        		<button class="btn btn-block btn-primary" id="hide-banner">Hide Banner</button>
-        		<br>
-        		<button class="btn btn-block btn-primary" id="unhide-banner">Unhide Banner</button>
-        		<br>
-        		<button class="btn btn-block btn-positive" id="show-interstitial">Show Interstitial</button>
-        		<br>
-        		<button class="btn btn-block btn-positive" id="show-native">Show Native</button>
-        		<br>
-        		<br>
-        		<input type="checkbox" name="use-location" value="yes" id="use-location"> Use location<br>
-    		</div>
+    <div class="card">
+        <button class="btn btn-block btn-primary" id="show-banner">Show Banner</button>
+        <br>
+        <button class="btn btn-block btn-primary" id="hide-banner">Hide Banner</button>
+        <br>
+        <button class="btn btn-block btn-primary" id="unhide-banner">Unhide Banner</button>
+        <br>
+        <button class="btn btn-block btn-positive" id="show-interstitial">Show Interstitial</button>
+        <br>
+        <button class="btn btn-block btn-positive" id="show-native">Show Native</button>
+        <br>
+        <br>
+        <input type="checkbox" name="use-location" value="yes" id="use-location"> Use location<br>
+    </div>
 ```
 
 – There are items for the native ad display:
 
 ```html
-    		<div class="native" id="native-component">
-	    		<br>
-	    		<br>
-        		<label id="nativeTitle" for="title">(Native ad title)</label>
-	    		<br>
-	    		<br>
-        		<label id="nativeBody" for="body">(Native ad body)</label>
-        		<br>
-        		<br>
-        		<img src="" alt="Icon" id="nativeIcon" width="40" height="40">
-        		<br>
-        		<br>
-        		<img src="" alt="Main Image" id="nativeMain" width="150" height="79"></img>
-        		<br>
-    		</div>
+    <div class="native" id="native-component">
+	    <br>
+	    <br>
+        <label id="nativeTitle" for="title">(Native ad title)</label>
+	    <br>
+	    <br>
+        <label id="nativeBody" for="body">(Native ad body)</label>
+        <br>
+        <br>
+        <img src="" alt="Icon" id="nativeIcon" width="40" height="40">
+        <br>
+        <br>
+        <img src="" alt="Main Image" id="nativeMain" width="150" height="79"></img>
+        <br>
+    </div>
 ```
 
 – There is a line adding the MobFoxPlugin.js:
@@ -126,40 +126,40 @@ MobFoxPlugin.createNative(<hash-id>);
 – There are 5 buttons and a checkbox:
 
 ```html
-    		<div class="card">
-        		<button class="btn btn-block btn-primary" id="show-banner">Show Banner</button>
-        		<br>
-        		<button class="btn btn-block btn-primary" id="hide-banner">Hide Banner</button>
-        		<br>
-        		<button class="btn btn-block btn-primary" id="unhide-banner">Unhide Banner</button>
-        		<br>
-        		<button class="btn btn-block btn-positive" id="show-interstitial">Show Interstitial</button>
-        		<br>
-        		<button class="btn btn-block btn-positive" id="show-native">Show Native</button>
-        		<br>
-        		<br>
-        		<input type="checkbox" name="use-location" value="yes" id="use-location"> Use location<br>
-    		</div>
+    <div class="card">
+        <button class="btn btn-block btn-primary" id="show-banner">Show Banner</button>
+        <br>
+        <button class="btn btn-block btn-primary" id="hide-banner">Hide Banner</button>
+        <br>
+        <button class="btn btn-block btn-primary" id="unhide-banner">Unhide Banner</button>
+        <br>
+        <button class="btn btn-block btn-positive" id="show-interstitial">Show Interstitial</button>
+        <br>
+        <button class="btn btn-block btn-positive" id="show-native">Show Native</button>
+        <br>
+        <br>
+        <input type="checkbox" name="use-location" value="yes" id="use-location"> Use location<br>
+    </div>
 ```
 
 – There are items for the native ad display:
 
 ```html
-    		<div class="native" id="native-component">
-	    		<br>
-	    		<br>
-        		<label id="nativeTitle" for="title">(Native ad title)</label>
-	    		<br>
-	    		<br>
-        		<label id="nativeBody" for="body">(Native ad body)</label>
-        		<br>
-        		<br>
-        		<img src="" alt="Icon" id="nativeIcon" width="40" height="40">
-        		<br>
-        		<br>
-        		<img src="" alt="Main Image" id="nativeMain" width="150" height="79"></img>
-        		<br>
-    		</div>
+    <div class="native" id="native-component">
+	    <br>
+	    <br>
+        <label id="nativeTitle" for="title">(Native ad title)</label>
+	    <br>
+	    <br>
+        <label id="nativeBody" for="body">(Native ad body)</label>
+        <br>
+        <br>
+        <img src="" alt="Icon" id="nativeIcon" width="40" height="40">
+        <br>
+        <br>
+        <img src="" alt="Main Image" id="nativeMain" width="150" height="79"></img>
+        <br>
+    </div>
 ```
 
 – There is a line adding the MobFoxPlugin.js:
