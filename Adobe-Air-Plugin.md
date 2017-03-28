@@ -4,7 +4,7 @@
 	
 1. In your “\<Project-name\>-app.xml” file, make sure the following lines are added:
 
-    ```xml
+    ```java
 <android>
     <manifestAdditions><![CDATA[
         <manifest android:installLocation="auto">
@@ -54,7 +54,7 @@
     ```
 1. In the view you want to put your ads in, add the following script into the mxml file:
 
-    ```xml
+    ```java
 <fx:Script>
 	<![CDATA[
 		import com.mobfox.air.plugin.MobFoxPluginController;
