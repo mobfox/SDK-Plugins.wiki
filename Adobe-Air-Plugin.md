@@ -6,7 +6,6 @@
 
     ```xml
 <android>
-    <colorDepth>16bit</colorDepth>
     <manifestAdditions><![CDATA[
         <manifest android:installLocation="auto">
             <uses-permission android:name="android.permission.INTERNET" />
