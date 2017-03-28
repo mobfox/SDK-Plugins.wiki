@@ -4,7 +4,7 @@
 	
 1. In your “\<Project-name\>-app.xml” file, make sure the following lines are added:
 
-    ```
+    ```xml
 <android>
     <colorDepth>16bit</colorDepth>
     <manifestAdditions><![CDATA[
