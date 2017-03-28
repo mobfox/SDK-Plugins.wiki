@@ -4,7 +4,6 @@
 	
 1. In your “\<Project-name\>-app.xml” file, make sure the following lines are added:
 
-    ```java
 <android>
     <manifestAdditions><![CDATA[
         <manifest android:installLocation="auto">
@@ -29,8 +28,7 @@
 			
     ]]></manifestAdditions>
 </android>
-```
-```
+
 <iPhone>
     <InfoAdditions><![CDATA[
 		<key>UIDeviceFamily</key>
@@ -52,7 +50,7 @@
 <extensions>
     <extensionID>com.mobfox.air.plugin</extensionID>
 </extensions>
-    ```
+   
 1. In the view you want to put your ads in, add the following script into the mxml file:
 
     ```java
