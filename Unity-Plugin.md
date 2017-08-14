@@ -7,7 +7,7 @@ Copy the following from ```SDK-Plugins/Unity/MobFox-Unity-Demo/Assets/Plugins/An
 <br/>
 ```AndroidManifest.xml file```<br />
 ```libs directory (and content)```<br />
-```res directory (and content)```
+```res directory (and content)```<br />
 3. In your Unity project, create a folder ```Assets/Scripts```.<br />
 Copy the following file from Scripts directory into that directory:<br />```MobFox.cs```<br /><br />![Unity Project Tree](https://github.com/mobfox/SDK-Plugins/blob/master/Unity/Docs/dir_structure.png)
 4. In your Unity project, create a game object called ```MobFoxObject```.<br /> Attach the MobFox script to it.
