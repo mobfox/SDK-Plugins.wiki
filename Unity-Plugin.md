@@ -3,7 +3,8 @@
 ## Installation
 1. Download or clone whole ```SDK-Plugins``` project and Extract ```SDK-Plugins/Unity``` content into a temporary directory.
 2. In your Unity project, create folder ```Assets/Plugin/Android```.<br />
-Copy the following from ```Plugins/Android``` into that directory:<br />
+Copy the following from ```SDK-Plugins/Unity/MobFox-Unity-Demo/Assets/Plugins/Android``` into that directory:
+<br/>
 ```AndroidManifest.xml file```<br />
 ```libs directory (and content)```<br />
 ```res directory (and content)```
@@ -48,9 +49,8 @@ Run Unity Demo project : https://github.com/mobfox/MobFox-iOS-SDK-Core-Lib/tree/
 Instructions:
 
 1. In your **Unity** project, create a folder ```Assets/Plugin/iOS```.
- Copy to that directory the files ```MobFoxUnityPlugin.h``` and ```MobFoxUnityPlugin.mm``` from  ```MobFox-iOS-SDK-Core-Lib/Plugins/Unity/```, ```MobFoxSDKCore.bundle``` and ```MobFoxSDKCore.framework``` from ```MobFox-iOS-SDK-Core-Lib```:
+ Copy to that directory the files ```MobFoxUnityPlugin.h``` , ```MobFoxUnityPlugin.mm``` and ```MobFoxSDKCore.framework``` from  ```SDK-Plugins/Unity/MobFox-Unity-Demo/Assets/Plugins/iOS/```: 
 
- * ```MobFoxSDKCore.bundle```
  * ```MobFoxSDKCore.framework```
  * ```MobFoxUnityPlugin.h```
  * ```MobFoxUnityPlugin.mm```
