@@ -5,10 +5,10 @@
 2. In your Unity project, create folder ```Assets/Plugin/Android```.<br />
 Copy the following from ```SDK-Plugins/Unity/MobFox-Unity-Demo/Assets/Plugins/Android``` into that directory:
 <br/>
-```AndroidManifest.xml file```<br />
-```libs directory (and content)```<br />
-```res directory (and content)```<br />
-<br />
+```AndroidManifest.xml file``` <br />
+```libs directory (and content)``` <br />
+```res directory (and content)``` <br />
+ <br />
 
 3. In your Unity project, create a folder ```Assets/Scripts```.<br />
 Copy the following file from Scripts directory into that directory:<br />```MobFox.cs```<br /><br />![Unity Project Tree](https://github.com/mobfox/SDK-Plugins/blob/master/Unity/Docs/dir_structure.png)
