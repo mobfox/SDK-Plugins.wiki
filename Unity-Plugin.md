@@ -2,7 +2,7 @@
 
 ## Installation
 1. Download or clone whole ```SDK-Plugins``` project and Extract ```SDK-Plugins/Unity``` content into a temporary directory.
-2. In your Unity project, create folder ```Assets/Plugin/Android```.<br />
+2. In your Unity project, create folder ```Assets/Plugins/Android```.<br />
 Copy the following from ```SDK-Plugins/Unity/MobFox-Unity-Demo/Assets/Plugins/Android``` into that directory:
 <br/>
 
